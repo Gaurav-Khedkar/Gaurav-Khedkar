@@ -180,9 +180,9 @@ I care about the full delivery lifecycle: **Infrastructure as Code → Automated
  
 <!-- ═══════════════════════════ WORKFLOW ═══════════════════════════ -->
  
-<h2 align="center">🔄 My Delivery Workflow</h2>
+<!-- <h2 align="center">🔄 My Delivery Workflow</h2>
  
-<p align="center"><i>From commit to production — automated, observable and repeatable</i></p>
+<p align="center"><i>From commit to production — automated, observable and repeatable</i></p> -->
  
 ```mermaid
 flowchart LR
@@ -200,11 +200,11 @@ flowchart LR
     class E,F,G,H aws;
 ```
  
-<br/>
+<!-- <br/> -->
  
 <!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
  
-<h2 align="center">🏗️ AWS Cloud &amp; DevOps Projects</h2>
+<!-- <h2 align="center">🏗️ AWS Cloud &amp; DevOps Projects</h2>
  
 <p align="center"><i>Real-world style infrastructure and automation builds</i></p>
  
@@ -326,11 +326,11 @@ flowchart LR
  
 <p align="center"><a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-FF9900?style=for-the-badge&logo=github&logoColor=white&labelColor=232F3E" alt="Explore all repositories" /></a></p>
  
-<br/>
+<br/> -->
  
 <!-- ═══════════════════════════ GITHUB STATS ═══════════════════════════ -->
  
-<h2 align="center">📊 GitHub Analytics</h2>
+<!-- <h2 align="center">📊 GitHub Analytics</h2>
  
 <table align="center">
 <tr>
@@ -355,7 +355,14 @@ flowchart LR
   <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub Trophies" width="95%" />
 </p>
  
-<br/>
+<br/> -->
+
+═══════════════════════════ CERTIFICATIONS ═══════════════════════════
+<h2 align="center">🏅 Certifications</h2>
+<p align="center">
+  <img src="https://www.credly.com/badges/6966dd44-c48e-4a41-8a0d-1053345b7eb2/public_url" alt="AWS Certified Cloud Practitioner" />
+</p>
+══════════════════════════════════════════════════════════════════════════════
  
 <!-- ═══════════════════════════ OPTIONAL: CERTIFICATIONS ═══════════════════════════
   Uncomment and edit this block once you earn certifications. Do not list any

@@ -357,10 +357,9 @@ flowchart LR
  
 <br/> -->
 
-═══════════════════════════ CERTIFICATIONS ═══════════════════════════
 <h2 align="center">🏅 Certifications</h2>
 <p align="center">
-  <img src="https://www.credly.com/badges/6966dd44-c48e-4a41-8a0d-1053345b7eb2/public_url" alt="AWS Certified Cloud Practitioner" />
+  <img src="https://github.com/Gaurav-Khedkar/Gaurav-Khedkar/blob/main/aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" />
 </p>
 ══════════════════════════════════════════════════════════════════════════════
  
